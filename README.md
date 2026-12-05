@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About Me
 
-🎓 I’m currently pursuing **B.Tech in Computer Science & Engineering**  
+🎓 I’m completed my **B.Tech in Computer Science & Engineering**  
 💡 Passionate about **Python Development, App Development, and Backend Integration**  
 🛠️ Skilled in **Flutter**, **Python**, and **Firebase**  
 🌱 Currently learning **React** and **Cloud Technologies**  
@@ -45,11 +45,7 @@
   </a>
 </p>
 
-## 🖼️ Fun Developer Banner
 
-<p align="center">
-  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Developer Banner" width="600"/>
-</p>
 
 ## 💬 Quote
 
