@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About Me
 
-🎓 I’m completed my **B.Tech in Computer Science & Engineering**  
+🎓 I completed my **B.Tech in Computer Science & Engineering**  
 💡 Passionate about **Python Development, App Development, and Backend Integration**  
 🛠️ Skilled in **Flutter**, **Python**, and **Firebase**  
 🌱 Currently learning **React** and **Cloud Technologies**  
